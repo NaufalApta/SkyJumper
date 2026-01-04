@@ -1,47 +1,51 @@
-Sky Jumper: The Lost Gem 💎 
+# Sky Jumper: The Lost Gem 💎
 
-Sky Jumper: The Lost Gem is a 2D Platformer Adventure game. It features a side-view side-scrolling perspective designed for the PC platform.
+## Sky Jumper: The Lost Gem is a 2D Platform Game (Adventure). It features a side-view side-scrolling perspective designed specifically for the PC platform.
+## 📖 Story & Premise
 
+**The Story:** A young explorer is trapped in the sky world following a mysterious storm.
 
-📖 Story & Premise
-A young explorer finds themselves trapped in a sky world following a mysterious storm. The game is set in a fantasy world featuring various floating islands. To restore balance to the world, the player must collect 5 elemental gems scattered across these islands to activate portals.
+**Setting:** The game takes place in a fantasy world featuring floating islands.
 
+**Objective:** Players must restore balance to the world by collecting 5 elemental gems scattered across these sky islands.
+## 🎮 Game Mechanics
 
+**Core Loop:** Players must run, jump, navigate obstacles, and collect gems to activate portals.
 
+**Player Actions:** Movement includes running, jumping, and picking up power-ups.
 
-🎮 Game Mechanics
-Core Loop: Players must run, jump, navigate obstacles, and collect gems.
+**Power-ups:** Features a "High Jump" to increase jump height for reaching elevated areas.
 
-Player Actions: Basic movements include running and jumping.
+**Checkpoint System:** Players will respawn at the last "Checkpoint Orb" after falling or being hit.
 
-Power-ups: Includes a "High Jump" ability to reach elevated areas.
+**Controls:** Left/Right Arrow Keys: Character movement.
 
-Checkpoint System: Players will respawn at the last "Checkpoint Orb" after falling or being hit.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Space Bar: Jumping.
+## 🏆 Rules & Objectives
 
-Controls: 
+**Win Condition:** Collect all gems in the level and reach the final portal.
 
-Left/Right Arrow Keys: Movement.
+**Lose Condition:** The player loses if they lose all 3 lives or fall below the screen into a ravine.
 
-Space Bar: Jumping.
+**Scoring:** The final score is determined by the total number of gems collected.
+## 🛠️ Technical Specifications
 
-🏆 Rules & Objectives
-Win Condition: Collect all gems in the level and reach the final portal.
+**Engine & Language:** Developed using Unity with C#.
 
-Lose Condition: The game ends if the player loses all 3 lives or falls into a ravine.
+**Level Design:** Features 3 distinct levels with gradually increasing difficulty.
 
-Scoring: The final score is determined by the total number of gems collected.
+**Challenges:** Includes obstacles such as moving platforms, traps, and chasms.
 
-🛠️ Technical Specifications
-Engine: Developed using Unity.
+**Antagonists:** Features enemies that move back and forth, such as a small bird or slime.
+## ✨ Why It’s Fun
 
-Language: Programmed in C#.
+**Flow Zone:** The game maintains a balance between fun and challenge to keep players engaged.
 
-Level Design: Features 3 distinct levels with gradually increasing difficulty.
+**Freedom:** Players can choose to explore for the fastest route or focus on collecting every gem for maximum points.
 
-Challenges: Includes obstacles like moving platforms, traps, and chasms, as well as antagonists that move back and forth.
-
-👥 Development Team
-This project was developed by:
+**Key Features:** Offers a unique sky world environment with responsive controls.
+## 👥 Development Team
+This project was presented by:
 
 Naufal Apta Rivarizq Ghathfaan (23523262) 
 
@@ -49,4 +53,4 @@ Ahsani Taufiq Khawarizmi (23523279)
 
 Muhammad Bagas Raya (23523223) 
 
-Brilliant Hard (23523272)
+Brilliant Hard (23523272) 
